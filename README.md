@@ -1,31 +1,23 @@
 <h1 align="center">Hi 👋, I'm Steve</h1>
 <h3 align="center">I graduated Summa Cum Laude with a bachelors in Web Development, and a second bachelors in Software Engineering</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=costigan-stephen&label=Profile%20views&color=0e75b6&style=flat" alt="costigan-stephen" /> </p>
+<p align="left"><img src="https://komarev.com/ghpvc/?username=costigan-stephen&label=Profile%20views&color=0e75b6&style=flat" alt="costigan-stephen" /></p>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=costigan-stephen" alt="costigan-stephen" /></a> </p>
+<p align="left"><a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=costigan-stephen" alt="costigan-stephen" /></a></p>
 
-<p align="left"> <a href="https://twitter.com/wallabydesigns" target="blank"><img src="https://img.shields.io/twitter/follow/wallabydesigns?logo=twitter&style=for-the-badge" alt="wallabydesigns" /></a> </p>
+<p align="left"><a href="https://twitter.com/wallabydesigns" target="blank"><img src="https://img.shields.io/twitter/follow/wallabydesigns?logo=twitter&style=for-the-badge" alt="wallabydesigns" /></a></p>
 
-- 🔭 I’m currently working on **A custom Web Panel using Laravel**
+- 🔭 I’m currently working on **A Monolithic personal project**
 
-- 🌱 I’m currently learning **FilamentPHP, Livewire**
+- 🌱 I’m currently learning **Rust**
 
 - 📫 How to reach me **steve@wallabydesigns.com**
 
 <h3 align="left">Connect with me:</h3>
 
-<style>
-.markdown-body table td, .markdown-body table tr {
-  border: none !important; 
-}
-.markdown-body table tr:nth-child(2n){
-    background: none !important;
-}
-</style>
 
-
-<table><tr>
+<table>
+  <tr>
 <td><a href="https://twitter.com/wallabydesigns" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="wallabydesigns" height="30" width="40" /></a></td>
 <td>&nbsp;&nbsp;</td>
 <td><a href="https://linkedin.com/in/stephen-costigan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="stephen-costigan" height="30" width="40" /></a></td>
