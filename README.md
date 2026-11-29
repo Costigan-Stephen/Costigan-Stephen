@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Steve</h1>
-<h3 align="center">I hold two bachelor's degrees, one in Web Development and the other in Software Engineering, and graduated **Summa Cum Laude** with both.</h3>
+<h3 align="center">I hold two bachelor's degrees, one in Web Development and the other in Software Engineering, and graduated Summa Cum Laude with both.</h3>
 
 <p align="left"><img src="https://komarev.com/ghpvc/?username=costigan-stephen&label=Profile%20views&color=0e75b6&style=flat" alt="costigan-stephen" /></p>
 
